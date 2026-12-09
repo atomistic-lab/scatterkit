@@ -14,7 +14,7 @@ Unreleased
 Philip Loche
 
 - Add a Zenodo badge, a DOI in ``CITATION.cff`` and citation instructions to the
-  README and the documentation
+  README and the documentation (#30)
 
 v0.1.2 (2026/11/25)
 -------------------
