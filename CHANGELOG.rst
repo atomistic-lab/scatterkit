@@ -9,6 +9,13 @@ CHANGELOG file
   - keep the format consistent (88 char width, Y/M/D date format) and do not
     use tabs but use spaces for formatting
 
+Unreleased
+----------
+Philip Loche
+
+- Add a Zenodo badge, a DOI in ``CITATION.cff`` and citation instructions to the
+  README and the documentation (#30)
+
 v0.1.2 (2026/11/25)
 -------------------
 Henrik Stooß

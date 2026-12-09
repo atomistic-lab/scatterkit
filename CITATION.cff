@@ -3,19 +3,24 @@ message: "If you use scatterkit in your work, please cite it as below."
 type: software
 title: scatterkit
 abstract: SAXS analysis of molecular dynamics simulations.
+# Author order: Henrik Stooß, Philip Loche, then all other authors
+# alphabetically by family name, Alexander Schlaich last. Insert new authors at
+# their alphabetical position; keep in sync with AUTHORS.rst and the BibTeX entry in README.rst.
 authors:
-  - family-names: Fischer
-    given-names: Kira
-  - family-names: Loche
-    given-names: Philip
-    orcid: "https://orcid.org/0000-0002-9112-0010"
-  - family-names: Schlaich
-    given-names: Alexander
-    orcid: "https://orcid.org/0000-0002-4250-363X"
   - family-names: Stooß
     given-names: Henrik
     orcid: "https://orcid.org/0000-0001-5450-267X"
+  - family-names: Loche
+    given-names: Philip
+    orcid: "https://orcid.org/0000-0002-9112-0010"
+  - family-names: Fischer
+    given-names: Kira
+  - family-names: Schlaich
+    given-names: Alexander
+    orcid: "https://orcid.org/0000-0002-4250-363X"
+doi: 10.5281/zenodo.24540328
 repository-code: "https://github.com/atomistic-lab/scatterkit"
+url: "https://atomistic-lab.github.io/scatterkit"
 license: GPL-3.0-or-later
 keywords:
   - molecular dynamics
